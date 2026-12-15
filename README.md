@@ -1,3 +1,20 @@
+# Bank Marketing Classification
+
+Random forest experiments for classifying bank marketing outcomes across two notebooks.
+
+## Start here
+
+[Open `RandomForest_Bank.ipynb`](RandomForest_Bank.ipynb)
+
+Compare the baseline analysis with [the individual experiment](RandomForest_Bank_Individu.ipynb). Check how the class distribution affects the interpretation of the reported metrics.
+
+## Notebook setup
+
+Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+
+<details>
+<summary>Original project documentation</summary>
+
 # Bank Marketing Classification using Random Forest
 
 Implementasi algoritma **Random Forest** untuk melakukan klasifikasi pada **Bank Marketing Dataset** menggunakan **Scikit-Learn**.
@@ -94,3 +111,5 @@ bank-marketing-random-forest/
 NIM: 0920240027  
 Program Studi Teknologi Rekayasa Perangkat Lunak  
 Politeknik Astra
+
+</details>
