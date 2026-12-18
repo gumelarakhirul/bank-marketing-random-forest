@@ -8,9 +8,23 @@ Random forest experiments for classifying bank marketing outcomes across two not
 
 Compare the baseline analysis with [the individual experiment](RandomForest_Bank_Individu.ipynb). Check how the class distribution affects the interpretation of the reported metrics.
 
-## Notebook setup
+## Run the experiments
 
-Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+From the repository root, use a fresh Python environment and launch JupyterLab.
+
+```sh
+python -m pip install jupyterlab pandas numpy matplotlib scikit-learn joblib
+python -m jupyterlab
+```
+
+Both notebooks read [bank.csv](bank.csv) from the working directory. To preserve the checked-in models, copy the notebooks and CSV into a separate working directory before running the cells in order.
+
+| Notebook | Output file |
+| --- | --- |
+| [Baseline](RandomForest_Bank.ipynb) | `random_forest_bank_pipeline.joblib` |
+| [Individual experiment](RandomForest_Bank_Individu.ipynb) | `best_random_forest_bank.joblib` |
+
+Only load Joblib files from trusted sources.
 
 <details>
 <summary>Original project documentation</summary>
@@ -98,8 +112,10 @@ Selain itu dilakukan analisis pengaruh hyperparameter:
 bank-marketing-random-forest/
 │
 ├── bank.csv
-├── RandomForest_BankMarketing.ipynb
-├── random_forest_bank.pkl
+├── RandomForest_Bank.ipynb
+├── RandomForest_Bank_Individu.ipynb
+├── random_forest_bank_pipeline.joblib
+├── best_random_forest_bank.joblib
 └── README.md
 ```
 
